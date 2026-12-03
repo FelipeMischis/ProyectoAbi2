@@ -1,0 +1,70 @@
+h1 {
+    color: #000000;
+}
+h2{
+    color: #000000;
+}
+
+header {
+    background-color: #764ca7;
+    padding: 20px;
+}
+.logo img {
+    width: 200px;
+    
+   
+}
+header h1 {
+    text-align: center;
+}
+main{
+    background-color: #8b6eac;
+}
+
+main{
+    padding: 20px;
+}
+
+p {
+    color: #070606;
+    line-height: 1.5;
+}
+
+.discos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.discos img {
+    display: block;
+    width: 400px;
+    height: auto;
+    margin: 20px auto;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+nav a {
+    color: #6b338b;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+
+.historia img {
+    width: 200px;
+}
+
+footer {
+    background-color: #764ca7;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}

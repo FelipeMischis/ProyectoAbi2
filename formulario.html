@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Votación de Lali</title>
+</head>
+<body>
+
+    <h1>¡Votá tu disco favorito de Lali!</h1>
+
+    <form id="formularioVotacion">
+
+        <h3>Elegí tu álbum favorito:</h3>
+
+        <input type="radio" name="disco" value="SOY">
+        SOY (2016)
+        <br><br>
+
+        <input type="radio" name="disco" value="LALI">
+        LALI (2023)
+        <br><br>
+
+        <input type="radio" name="disco" value="LIBRA">
+        LIBRA (2020)
+        <br><br>
+
+        <hr>
+
+        <h3>Datos del votante</h3>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+        <br><br>
+
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" required>
+        <br><br>
+
+        <label for="email">Correo:</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label for="opinion">¿Qué te pareció la votación?</label>
+        <br>
+        <textarea id="opinion"></textarea>
+        <br><br>
+
+        <button type="submit">ENVIAR VOTO</button>
+
+    </form>
+
+    <p id="mensaje"></p>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
